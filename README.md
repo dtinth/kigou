@@ -8,7 +8,7 @@
 
 > Format your writing for easy scanning. Use kigou (e.g. hishigata, shikaku, yajirushi, komejirushi, marusuuji), jisage and futoji. Don't pack multiple things in one line just to save vertical space.
 
-※ The Japanese words do most of the work.
+※ The Japanese words [do most of the work](https://x.com/mattpocockuk/status/2066922013000671731).
 
 ## ■ Install
 
