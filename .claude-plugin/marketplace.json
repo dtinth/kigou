@@ -1,0 +1,15 @@
+{
+  "name": "kigou",
+  "description": "Optimize agent responses for easy scanning",
+  "owner": {
+    "name": "dtinth",
+    "url": "https://github.com/dtinth"
+  },
+  "plugins": [
+    {
+      "name": "kigou",
+      "source": "./",
+      "description": "Optimize agent responses for easy scanning"
+    }
+  ]
+}

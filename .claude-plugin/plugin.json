@@ -1,0 +1,10 @@
+{
+  "name": "kigou",
+  "description": "Optimize agent responses for easy scanning",
+  "author": {
+    "name": "dtinth",
+    "url": "https://github.com/dtinth"
+  },
+  "homepage": "https://github.com/dtinth/kigou",
+  "repository": "https://github.com/dtinth/kigou"
+}
